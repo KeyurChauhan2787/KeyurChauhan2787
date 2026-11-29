@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<a href="www.linkedin.com/in/keyur-chauhan-146325415">
+<a href="https://www.linkedin.com/in/keyur-chauhan-146325415/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
