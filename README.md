@@ -38,10 +38,15 @@
 
 ### 🚀 Featured Projects
 
+### 🚀 Featured Projects
+
 | Sr. No. | Project Name | Technology Used | Project Link |
 |:---:|---|---|---|
-| 1 | Bank Management System | Java, HTML, CSS | [View Project]([YOUR_PROJECT_LINK](https://bankmanagementjavaproject.vercel.app/)) |
-| 2 | ClickCart – E-Commerce Website | React.js, CSS, JavaScript | [View Project]([YOUR_PROJECT_LINK](https://click-cart-demo-e-commerce.vercel.app/)) |
+| 1 | Bank Management System | Java, HTML, CSS | [View Project](YOUR_PROJECT_LINK) |
+| 2 | ClickCart – E-Commerce Website | React.js, CSS, JavaScript | [[View Project](https://click-cart-demo-e-commerce.vercel.app/)](YOUR_PROJECT_LINK) |
+| 3 | Smart Grocery Store | React.js, Node.js, CSS | [View Project](YOUR_PROJECT_LINK) |
+
+
 
 ---
 
