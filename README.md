@@ -36,10 +36,6 @@
 
 ### 🚀 Featured Projects
 
-### 🚀 Featured Projects
-
-### 🚀 Featured Projects
-
 | Sr. No. | Project Name | Technology Used | Project Link |
 |:---:|---|---|---|
 | 1 | Bank Management System | Java, HTML, CSS |[[View Project](https://bankmanagementjavaproject.vercel.app/)] |
