@@ -21,6 +21,8 @@
 - 📱 Interested in mobile application development
 - 💻 Exploring web development and programming
 - 🎯 My goal is to create useful apps and meaningful projects
+- 🌐 Interested in Full Stack Web Development
+- 💡 Passionate about building real-world applications
 
 ---
 
@@ -74,8 +76,8 @@
 
 <div align="center">
 
-<a href="https://github.com/KeyurChauhan2787">
-  <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub Profile" />
+<a href="www.linkedin.com/in/keyur-chauhan-146325415">
+  <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin" />
 </a>
 
 </div>
